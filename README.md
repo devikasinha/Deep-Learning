@@ -1,2 +1,2 @@
-# Deep-Learning
-Deep Learning is inspired by the structure and function of the human brain. It utilizes Artificial Neural Networks (ANNs) with multiple layers (hence "deep") to automatically learn representations, patterns, and features from data without manual feature engineering.
+# Deep Learning
+Modeled after the human brain, Deep Learning uses multi-layered Artificial Neural Networks (ANNs) to automatically recognize patterns and learn directly from data—eliminating the need for manual feature extraction.
